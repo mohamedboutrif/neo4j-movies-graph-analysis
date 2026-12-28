@@ -79,7 +79,7 @@ data/
 └── movies-50.dump
 ```
 
-- `Neo4j_Movies_Project_Report.docx` — project description, method, graph image, ten questions, results, and Cypher queries.
+- `Neo4j_Movies_Project_Report.pdf` — project description, method, graph image, ten questions, results, and Cypher queries.
 - `Neo4j_Movies_Queries.cypher` — the ten numbered queries, ready to run individually.
 - `visualisation.png` — relationship graph for *The Matrix*.
 - `data/movies-50.dump` — local Neo4j database dump used for the analysis.
