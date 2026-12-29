@@ -66,8 +66,6 @@ The graph below shows the people connected to *The Matrix* by `ACTED_IN` and `DI
 5. Open `Neo4j_Movies_Queries.cypher` and run each numbered query separately.
 6. Review the result tables and compare them with the results in this README and the project report.
 
-The dump was loaded and analyzed with Neo4j 5.26.34. Keep the dump in the repository's `data` folder so the relative path in these instructions matches the repository layout.
-
 ## Project Files
 
 ```text
